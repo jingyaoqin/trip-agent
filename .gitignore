@@ -1,0 +1,7 @@
+node_modules/
+dist/
+eval-results/
+chat.json
+.env
+.env.*
+!.env.example
